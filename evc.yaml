@@ -1,0 +1,10 @@
+apiVersion: kopf.dev/v1
+kind: EphemeralVolumeClaim
+metadata:
+  name: my-claim
+spec:
+  size: 1G
+status:
+  create_fn:
+    pvc-name: my-claim
+  kopf: {}
